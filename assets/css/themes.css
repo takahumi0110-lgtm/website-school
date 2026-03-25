@@ -1,0 +1,112 @@
+/* ============================================================
+   themes.css — CSS変数によるカラーテーマ管理
+   Theme A（初期値）: 信頼・クリーン（青 × オレンジ）
+   Theme B: 情熱・活発（赤 × 青）
+   Theme C: 自然・成長（緑 × 黄）
+   ============================================================ */
+
+/* ---- Theme A: 信頼・クリーン ---- */
+:root,
+:root[data-theme="A"] {
+  --color-primary:       #1E3A8A;
+  --color-primary-light: #2563EB;
+  --color-primary-dark:  #1e3375;
+  --color-accent:        #F59E0B;
+  --color-accent-light:  #FCD34D;
+  --color-accent-dark:   #D97706;
+
+  --color-bg:            #F8FAFC;
+  --color-surface:       #FFFFFF;
+  --color-surface-2:     #F1F5F9;
+  --color-text:          #1E293B;
+  --color-text-muted:    #64748B;
+  --color-border:        #E2E8F0;
+
+  --hero-bg-from:        #0F172A;
+  --hero-bg-to:          #1E3A8A;
+  --hero-overlay:        rgba(15, 23, 42, 0.55);
+
+  --nav-bg:              rgba(15, 23, 42, 0.95);
+  --nav-text:            #FFFFFF;
+
+  --badge-bg:            rgba(30, 58, 138, 0.1);
+  --badge-text:          #1E3A8A;
+
+  --cta-bg:              #1E3A8A;
+  --cta-text:            #FFFFFF;
+
+  --shadow-sm:  0 1px 3px rgba(30, 58, 138, 0.08);
+  --shadow-md:  0 4px 16px rgba(30, 58, 138, 0.12);
+  --shadow-lg:  0 8px 32px rgba(30, 58, 138, 0.18);
+  --shadow-hover: 0 12px 40px rgba(30, 58, 138, 0.25);
+}
+
+/* ---- Theme B: 情熱・活発 ---- */
+:root[data-theme="B"] {
+  --color-primary:       #DC2626;
+  --color-primary-light: #EF4444;
+  --color-primary-dark:  #b91c1c;
+  --color-accent:        #1D4ED8;
+  --color-accent-light:  #3B82F6;
+  --color-accent-dark:   #1d40bb;
+
+  --color-bg:            #FFF8F8;
+  --color-surface:       #FFFFFF;
+  --color-surface-2:     #FEF2F2;
+  --color-text:          #1C1917;
+  --color-text-muted:    #78716C;
+  --color-border:        #FECACA;
+
+  --hero-bg-from:        #1C0606;
+  --hero-bg-to:          #7F1D1D;
+  --hero-overlay:        rgba(28, 6, 6, 0.55);
+
+  --nav-bg:              rgba(28, 6, 6, 0.95);
+  --nav-text:            #FFFFFF;
+
+  --badge-bg:            rgba(220, 38, 38, 0.1);
+  --badge-text:          #DC2626;
+
+  --cta-bg:              #DC2626;
+  --cta-text:            #FFFFFF;
+
+  --shadow-sm:  0 1px 3px rgba(220, 38, 38, 0.08);
+  --shadow-md:  0 4px 16px rgba(220, 38, 38, 0.12);
+  --shadow-lg:  0 8px 32px rgba(220, 38, 38, 0.18);
+  --shadow-hover: 0 12px 40px rgba(220, 38, 38, 0.28);
+}
+
+/* ---- Theme C: 自然・成長 ---- */
+:root[data-theme="C"] {
+  --color-primary:       #166534;
+  --color-primary-light: #16A34A;
+  --color-primary-dark:  #14532d;
+  --color-accent:        #FBBF24;
+  --color-accent-light:  #FDE68A;
+  --color-accent-dark:   #D97706;
+
+  --color-bg:            #F0FDF4;
+  --color-surface:       #FFFFFF;
+  --color-surface-2:     #DCFCE7;
+  --color-text:          #14532D;
+  --color-text-muted:    #4B7A5E;
+  --color-border:        #BBF7D0;
+
+  --hero-bg-from:        #052E16;
+  --hero-bg-to:          #166534;
+  --hero-overlay:        rgba(5, 46, 22, 0.55);
+
+  --nav-bg:              rgba(5, 46, 22, 0.95);
+  --nav-text:            #FFFFFF;
+
+  --badge-bg:            rgba(22, 101, 52, 0.1);
+  --badge-text:          #166534;
+
+  --cta-bg:              #166534;
+  --cta-text:            #FFFFFF;
+
+  --shadow-sm:  0 1px 3px rgba(22, 101, 52, 0.08);
+  --shadow-md:  0 4px 16px rgba(22, 101, 52, 0.12);
+  --shadow-lg:  0 8px 32px rgba(22, 101, 52, 0.18);
+  --shadow-hover: 0 12px 40px rgba(22, 101, 52, 0.28);
+}

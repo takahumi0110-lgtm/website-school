@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="A">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="〇〇サッカースクールの活動内容ページ。幼児から中学生まで年齢別クラスと週間スケジュールをご確認いただけます。">
+  <title>活動内容 | 〇〇 SOCCER SCHOOL</title>
+  <link rel="stylesheet" href="assets/css/themes.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- NavBar -->
+  <nav class="navbar" role="navigation" aria-label="メインナビゲーション">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <img src="assets/images/ui/logo-dummy.svg" alt="〇〇 Soccer School ロゴ">
+      </a>
+      <ul class="navbar__nav" id="main-nav">
+        <li><a href="index.html" class="navbar__link">ホーム</a></li>
+        <li><a href="activities.html" class="navbar__link active">活動内容</a></li>
+        <li><a href="contact.html" class="navbar__link">お問い合わせ</a></li>
+        <li><a href="contact.html" class="navbar__link navbar__cta">無料体験に申し込む</a></li>
+      </ul>
+      <button class="navbar__hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <div class="page-hero" role="banner">
+    <span class="section-label" style="background:rgba(255,255,255,0.12);color:var(--color-accent);">ACTIVITIES</span>
+    <h1 class="page-hero__title">活動内容・クラス紹介</h1>
+    <p class="page-hero__sub">年齢とスキルに合わせた充実のプログラムをご用意しています。</p>
+  </div>
+
+  <!-- Classes Section -->
+  <section class="section" aria-labelledby="classes-title">
+    <div class="container">
+      <span class="section-label">CLASSES</span>
+      <h2 class="section-title" id="classes-title">年齢別クラス一覧</h2>
+      <p class="section-sub">各クラスは少人数制（最大15名）。コーチがお子様一人ひとりをしっかりと見ます。</p>
+
+      <div class="classes-grid">
+
+        <!-- U-6 -->
+        <div class="class-card">
+          <div class="class-card__header">
+            <div class="class-card__age">U–6</div>
+            <div class="class-card__label">幼児クラス（3〜5歳）</div>
+          </div>
+          <div class="class-card__body">
+            <h3 class="class-card__name">ボールとなかよしクラス</h3>
+            <p class="class-card__desc">
+              サッカーの楽しさを体いっぱいで感じてもらう入門クラス。ゲーム感覚の練習でドリブルやパスの基本を身につけます。
+            </p>
+            <div class="class-card__info">
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                毎週土曜日 9:00〜10:00
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                定員 10名 / 少人数重視
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                月謝 ¥4,800（税込）
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- U-9 -->
+        <div class="class-card">
+          <div class="class-card__header">
+            <div class="class-card__age">U–9</div>
+            <div class="class-card__label">小学生低学年クラス（6〜8歳）</div>
+          </div>
+          <div class="class-card__body">
+            <h3 class="class-card__name">基礎スキル習得クラス</h3>
+            <p class="class-card__desc">
+              正しい姿勢・ドリブル・トラップ・シュートの基礎をしっかり習得。試合感覚もゲーム形式で自然に養います。
+            </p>
+            <div class="class-card__info">
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                火・木 16:30〜18:00
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                定員 15名
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                月謝 ¥6,800（税込）
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- U-12 -->
+        <div class="class-card">
+          <div class="class-card__header">
+            <div class="class-card__age">U–12</div>
+            <div class="class-card__label">小学生高学年クラス（9〜12歳）</div>
+          </div>
+          <div class="class-card__body">
+            <h3 class="class-card__name">チーム戦術入門クラス</h3>
+            <p class="class-card__desc">
+              個人技術のレベルアップに加え、ポジション・フォーメーション・状況判断をチームで学ぶ実践的なクラスです。
+            </p>
+            <div class="class-card__info">
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                火・木・土 16:30〜18:30
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                定員 15名
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                月謝 ¥7,800（税込）
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- U-15 -->
+        <div class="class-card">
+          <div class="class-card__header">
+            <div class="class-card__age">U–15</div>
+            <div class="class-card__label">ジュニアユース（中学生）</div>
+          </div>
+          <div class="class-card__body">
+            <h3 class="class-card__name">ジュニアユース育成クラス</h3>
+            <p class="class-card__desc">
+              フィジカル強化・映像分析・実戦形式の練習試合など、本格的な競技力向上を目指す選手のためのクラスです。
+            </p>
+            <div class="class-card__info">
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                月〜金 17:00〜19:00
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                定員 20名
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                月謝 ¥9,800（税込）
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- GK Special -->
+        <div class="class-card">
+          <div class="class-card__header" style="background: linear-gradient(135deg, var(--color-accent-dark), var(--color-accent));">
+            <div class="class-card__age" style="color: #1a1a1a;">GK</div>
+            <div class="class-card__label" style="color: rgba(0,0,0,0.65);">ゴールキーパー専門クラス</div>
+          </div>
+          <div class="class-card__body">
+            <h3 class="class-card__name">GKスペシャリストクラス</h3>
+            <p class="class-card__desc">
+              GK専門コーチによる特別プログラム。セービング・ポジショニング・コーチングなど、GKとして必要なスキルを集中強化します。
+            </p>
+            <div class="class-card__info">
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                毎週日曜日 10:00〜12:00
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                U-9〜U-15 対象 / 定員 8名
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                月謝 ¥5,800（税込）※他クラスと併用可
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Open -->
+        <div class="class-card">
+          <div class="class-card__header" style="background: linear-gradient(135deg, #475569, #64748B);">
+            <div class="class-card__age">FREE</div>
+            <div class="class-card__label" style="color:rgba(255,255,255,0.7);">無料体験クラス</div>
+          </div>
+          <div class="class-card__body">
+            <h3 class="class-card__name">無料体験・見学</h3>
+            <p class="class-card__desc">
+              初めてのお子様でも安心してご参加いただけます。コーチがマンツーマンでサポートしますので、お気軽にどうぞ。
+            </p>
+            <div class="class-card__info">
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                毎週土・日 随時受付
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20,6 9,17 4,12"/></svg>
+                費用は一切かかりません
+              </div>
+              <div class="class-info-row">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.43 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                要事前予約（Web or 電話）
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Weekly Schedule -->
+  <section class="section section--alt" aria-labelledby="schedule-title">
+    <div class="container">
+      <span class="section-label">SCHEDULE</span>
+      <h2 class="section-title" id="schedule-title">週間スケジュール</h2>
+      <p class="section-sub">練習日・時間帯をご確認ください。変更がある場合は公式SNSでお知らせします。</p>
+
+      <div class="schedule-wrapper">
+        <table class="schedule-table" aria-label="週間練習スケジュール">
+          <thead>
+            <tr>
+              <th scope="col">クラス</th>
+              <th scope="col">月</th>
+              <th scope="col">火</th>
+              <th scope="col">水</th>
+              <th scope="col">木</th>
+              <th scope="col">金</th>
+              <th scope="col">土</th>
+              <th scope="col">日</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>U–6（幼児）</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td><span class="schedule-dot" title="9:00〜10:00">●</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>U–9（低学年）</td>
+              <td>—</td>
+              <td><span class="schedule-dot" title="16:30〜18:00">●</span></td>
+              <td>—</td>
+              <td><span class="schedule-dot" title="16:30〜18:00">●</span></td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>U–12（高学年）</td>
+              <td>—</td>
+              <td><span class="schedule-dot" title="16:30〜18:30">●</span></td>
+              <td>—</td>
+              <td><span class="schedule-dot" title="16:30〜18:30">●</span></td>
+              <td>—</td>
+              <td><span class="schedule-dot" title="15:00〜17:00">●</span></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>U–15（中学生）</td>
+              <td><span class="schedule-dot" title="17:00〜19:00">●</span></td>
+              <td><span class="schedule-dot" title="17:00〜19:00">●</span></td>
+              <td><span class="schedule-dot" title="17:00〜19:00">●</span></td>
+              <td><span class="schedule-dot" title="17:00〜19:00">●</span></td>
+              <td><span class="schedule-dot" title="17:00〜19:00">●</span></td>
+              <td>—</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td>GKクラス</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td><span class="schedule-dot" title="10:00〜12:00">●</span></td>
+            </tr>
+            <tr>
+              <td style="color: var(--color-text-muted); font-weight: 400;">無料体験</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td>—</td>
+              <td style="color: var(--color-accent-dark); font-weight: 600;">随時</td>
+              <td style="color: var(--color-accent-dark); font-weight: 600;">随時</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.82rem; color:var(--color-text-muted); margin-top: 16px; text-align:center;">
+        ● 練習あり&nbsp;&nbsp;|&nbsp;&nbsp;— 練習なし&nbsp;&nbsp;|&nbsp;&nbsp;祝日・大会時は変更になる場合があります
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section" aria-labelledby="act-cta-title">
+    <div class="container" style="position:relative;z-index:1;text-align:center;">
+      <span class="section-label">JOIN US</span>
+      <h2 class="section-title" id="act-cta-title">まずは無料体験から<br>始めてみよう。</h2>
+      <p class="section-sub">入会の前にグラウンドの雰囲気や練習の内容をご確認いただけます。<br>ご不明な点はお気軽にお問い合わせください。</p>
+      <a href="contact.html" class="btn btn--primary" id="act-cta-btn" style="font-size:1.05rem; padding:16px 40px;">
+        無料体験に申し込む
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <img src="assets/images/ui/logo-dummy.svg" alt="〇〇 Soccer School">
+          <p>〇〇サッカースクールは、「スポーツを通じて子どもたちの未来を豊かにする」という理念のもと、地域に根ざした活動を続けています。</p>
+        </div>
+        <div>
+          <p class="footer__heading">ページ</p>
+          <ul class="footer__links">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="activities.html">活動内容</a></li>
+            <li><a href="contact.html">お問い合わせ</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">お問い合わせ</p>
+          <ul class="footer__links">
+            <li><a href="tel:0120-XXX-XXX">📞 0120-XXX-XXX</a></li>
+            <li><a href="mailto:info@example.com">✉ info@example.com</a></li>
+            <li style="color:rgba(255,255,255,0.4); font-size:0.82rem; margin-top:4px;">受付 9:00〜18:00（土日含む）</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 20XX 〇〇 SOCCER SCHOOL All Rights Reserved.&nbsp;&nbsp;|&nbsp;&nbsp;このサイトはデモ用サンプルです。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Theme Switcher -->
+  <div class="theme-switcher" role="group" aria-label="カラーテーマ選択">
+    <span class="theme-switcher__label">🎨 テーマ変更</span>
+    <div class="theme-switcher__btns">
+      <button class="theme-btn theme-btn--a active" data-theme="A" aria-label="テーマA" aria-pressed="true" title="Theme A: 信頼・クリーン"></button>
+      <button class="theme-btn theme-btn--b" data-theme="B" aria-label="テーマB" aria-pressed="false" title="Theme B: 情熱・活発"></button>
+      <button class="theme-btn theme-btn--c" data-theme="C" aria-label="テーマC" aria-pressed="false" title="Theme C: 自然・成長"></button>
+    </div>
+  </div>
+
+  <script src="assets/js/theme-switcher.js"></script>
+</body>
+</html>
